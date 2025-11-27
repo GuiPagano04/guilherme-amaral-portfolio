@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Guilherme do Amaral</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header class="site-header">
+    <div class="container">
+      <h1>Guilherme do Amaral</h1>
+      <nav class="nav">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="theme-toggle">Alternar Tema</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="sobre" class="card">
+      <h2>Sobre mim</h2>
+      <p>Olá! Eu sou <strong>Guilherme do Amaral</strong>, estagiário de BI na Qualcomm. Dados são minha paixão — tudo começou quando conheci o <strong>Python</strong> na minha primeira graduação de <strong>ADS na Uninter</strong> um tempo atrás. Foi quando conheci a área e desde então foquei nela.</p>
+      <div class="grid-2">
+        <div class="subcard">
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Estudar Python, manipulações e automatização de análises com pandas</li>
+            <li>Ouvir podcast e música</li>
+            <li>Andar de long e skate</li>
+          </ul>
+        </div>
+        <div class="subcard">
+          <h3>Objetivos</h3>
+          <ul>
+            <li>Virar analista ou cientista de dados (ainda decidindo)</li>
+            <li>Me estabilizar na área e entrar no mercado como analista júnior</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao" class="card">
+      <h2>Formação</h2>
+      <div class="grid-2">
+        <div class="subcard">
+          <h3>Educação</h3>
+          <p><strong>Análise e Desenvolvimento de Sistemas — Uninter</strong></p>
+          <p><strong>Cursos livres:</strong> Python, Power BI, SQL, Excel, Power Apps, Power Automate</p>
+        </div>
+        <div class="subcard">
+          <h3>Idiomas</h3>
+          <p>Inglês — Fluente</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="card">
+      <h2>Portfólio</h2>
+      <ul>
+        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiYjE3ZTZkZjctNjg3Yi00YTFiLWJjMzktMjI0Njg4MTkxODg0IiwidCI6ImIzMTQxZDE4LTkxOWEtNDQxYy05YTE1LWVhMjNiZjJhNjU2NyJ9" target="_blank">Projeto 1 — Power BI (Visualização)</a></li>
+        <li><a href="https://github.com/GuiPagano04/Dashboard_vendas_produtos_Qualcomm" target="_blank">Projeto 2 — Power BI (Repositório GitHub)</a></li>
+      </ul>
+    </section>
+
+    <section id="contato" class="card">
+      <h2>Contato</h2>
+      <form id="contact-form">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Guilherme do Amaral — Portfólio</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
